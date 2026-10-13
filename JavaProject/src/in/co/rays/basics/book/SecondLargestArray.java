@@ -7,13 +7,17 @@ public class SecondLargestArray {
 			for(int i=1;i<=arr.length-1;i++) {
 				if(arr[i]>f)
 					f=arr[i];
-				
+          
+			}
+			for(int i=1;i<=arr.length-1;i++) {
+				if(arr[i]<f && arr[i]>s)
+					s=arr[i];
 			}
 			return s;
 		}
 		
 		public static void main(String[] args) {
-			int[] arr= {10,20,30,40,50};
+			int[] arr= {20,4,24,30,6,9,18};
 			int n=secondLargestNumber(arr);
 			System.out.println("Largest number in array: "+ n);
 			
