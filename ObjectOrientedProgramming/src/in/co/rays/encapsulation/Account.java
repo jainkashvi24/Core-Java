@@ -39,10 +39,32 @@ public class Account {
 		if(amount>balance) {
 			System.out.println("Balance is insufficient");
 		}
+		else if(balance<=1000)
+		{
+			System.out.println("Minimum is balance should be 1000 ");
+		}
 		else {
 			balance=balance-amount;
 		System.out.println("After Withdraw:" + balance);
 	}
+		
 	}
 	
+	public void fundTransfer(double amount) {
+		if(amount>balance) {
+			System.out.println("Balance is insufficient");
+		}
+		else if(balance<=1000)
+		{
+			System.out.println("Minimum is balance should be 1000 ");
+		}
+		else {
+			balance=balance-amount;
+			
+		System.out.println("After Withdraw:" + balance);
+		
+		
+	}
+	
+}
 }

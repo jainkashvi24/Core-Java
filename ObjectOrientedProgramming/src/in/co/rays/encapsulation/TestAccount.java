@@ -6,7 +6,7 @@ public class TestAccount {
 		Account ac= new Account();
 		ac.setNumber("9407390273");
 		ac.setAccountType("Saving");
-		ac.setBalance(0);
+		ac.setBalance(500);
 		
 		System.out.println(ac.getNumber());
 		System.out.println(ac.getAccountType());

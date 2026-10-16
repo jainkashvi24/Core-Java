@@ -33,11 +33,11 @@ public class Person {
 		return address;
 	}
 	
-	public boolean getAge(int age) {
-		if(age>AGE)
-		 return true;
+	public int getAge(Date dob) {
+		Date d = new Date();
+		int age = d.getYear()-dob.getYear();
 		
-	 return false;
+		return age;
 	}
 
 }
