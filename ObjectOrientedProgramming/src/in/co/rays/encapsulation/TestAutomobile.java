@@ -13,9 +13,9 @@ public class TestAutomobile {
 		System.out.println(am.getSpeed());
 		System.out.println(am.getMake());
 		
-		am.brake(am.getSpeed());
-		am.changeGear(am.getGear());
-		am.accelerator(am.getSpeed());
+		am.brake();
+		am.changeGear();
+		am.accelerator();
 	}
 
 }

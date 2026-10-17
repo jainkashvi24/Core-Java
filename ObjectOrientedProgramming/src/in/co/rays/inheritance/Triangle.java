@@ -21,7 +21,7 @@ public class Triangle extends Shape{
 		return height;
 	}
 	
-	public void area(int base,int height) {
+	public void area() {
 		double area = 0.5 * base* height;
 		System.out.println("Area of triangle:"+ area);
 	}

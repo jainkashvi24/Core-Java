@@ -41,7 +41,7 @@ public class Automobile {
 		return gear;
 	}
 	
-	public void brake(int speed) {
+	public void brake() {
 		if(speed>=80) {
 			speed=0;
 		System.out.println("Brake applied");	
@@ -51,8 +51,8 @@ public class Automobile {
 		}
 	}
 		
-		public void changeGear(int gear) {
-			if(gear>GEARS) {
+		public void changeGear() {
+			if(gear>=GEARS) {
 				System.out.println("Already on last gear");
 			}else
 			   {
@@ -61,7 +61,7 @@ public class Automobile {
 			   }		
 	}
 		
-		public void accelerator(int speed) {
+		public void accelerator() {
 			if(speed>=100)
 				System.out.println("Last stage on accelerator");
 			else {

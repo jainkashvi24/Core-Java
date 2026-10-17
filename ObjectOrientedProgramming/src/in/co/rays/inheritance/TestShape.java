@@ -11,7 +11,7 @@ public class TestShape {
 		System.out.println(c.getColor());
 		System.out.println(c.getBorderWidth());
 		System.out.println(c.getRadius());
-		c.area(Circle.PIE, c.getRadius());
+		c.area();
 
 		Rectangle r = new Rectangle();
 		r.setColor("Yellow");
@@ -38,7 +38,7 @@ public class TestShape {
 		System.out.println(t.getBorderWidth());
 		System.out.println(t.getHeight());
 		
-		t.area(t.getBase(), t.getHeight());
+		t.area();
 
 	}
 

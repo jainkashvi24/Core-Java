@@ -13,7 +13,7 @@ public class Circle extends Shape{
 		return radius;
 	}
 	
-	public void area(double PIE, int radius) {
+	public void area() {
 		
 		double area = PIE*(radius*radius);
 		System.out.println("Area of circle is :" +area);

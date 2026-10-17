@@ -14,7 +14,7 @@ public class TestPerson {
 		System.out.println(ps.getName());
 		System.out.println(sf.format(ps.getDob()));
 		System.out.println(ps.getAddress());
-		int age=ps.getAge(ps.getDob());
+		int age=ps.getAge();
 		  if(age>=Person.AGE)
 			  System.out.println("Eligible to vote");
 		  else 

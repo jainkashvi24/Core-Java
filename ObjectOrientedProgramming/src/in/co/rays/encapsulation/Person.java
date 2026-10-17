@@ -33,7 +33,7 @@ public class Person {
 		return address;
 	}
 	
-	public int getAge(Date dob) {
+	public int getAge() {
 		Date d = new Date();
 		int age = d.getYear()-dob.getYear();
 		
