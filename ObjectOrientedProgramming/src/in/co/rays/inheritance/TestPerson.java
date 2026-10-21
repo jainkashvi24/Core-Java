@@ -24,19 +24,19 @@ public class TestPerson {
 		d.setAddress("Indore");
 		d.setDateOfBirth(sf.parse("2000-11-29"));
 		d.setRegistrationNo("12345");
-		
+
 		System.out.println(d.getName());
 		System.out.println(d.getAddress());
 		System.out.println(d.getRegistrationNo());
 		System.out.println(d.getDateOfBirth());
-		
+
 		Student st = new Student();
 		st.setName("Ayushi");
 		st.setAddress("Indore");
 		st.setDateOfBirth(sf.parse("2002-06-02"));
 		st.setMarks(100);
 		st.setRollNo("2411202");
-		
+
 		System.out.println(st.getName());
 		System.out.println(st.getAddress());
 		System.out.println(st.getMarks());

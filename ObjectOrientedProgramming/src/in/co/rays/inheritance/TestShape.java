@@ -27,17 +27,17 @@ public class TestShape {
 		r.area(r.getLength(), r.getWidth());
 
 		Triangle t = new Triangle();
-		
+
 		t.setColor("Blue");
 		t.setBorderWidth(5);
 		t.setBase(3);
 		t.setHeight(2);
-		
+
 		System.out.println(t.getColor());
 		System.out.println(t.getBase());
 		System.out.println(t.getBorderWidth());
 		System.out.println(t.getHeight());
-		
+
 		t.area();
 
 	}

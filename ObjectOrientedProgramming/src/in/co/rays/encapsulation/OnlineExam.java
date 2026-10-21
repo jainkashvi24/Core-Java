@@ -15,35 +15,35 @@ public class OnlineExam {
 	public void setSubject(String subject) {
 		this.subject = subject;
 	}
-	
+
 	public void setTotalQuestions(int totalQuestions) {
-		this.totalQuestions=totalQuestions;
+		this.totalQuestions = totalQuestions;
 	}
 
 	public void setDuration(int duration) {
-		this.duration=duration;
+		this.duration = duration;
 	}
-	
+
 	public void setTotalMarks(int totalMarks) {
-		this.totalMarks=totalMarks;
+		this.totalMarks = totalMarks;
 	}
-	
+
 	public int getExamId() {
 		return examId;
 	}
-	
+
 	public String getSubject() {
 		return subject;
 	}
-	
+
 	public int getTotalQuestions() {
 		return totalQuestions;
 	}
-	
+
 	public int getDuration() {
 		return duration;
 	}
-	
+
 	public int getTotalMarks() {
 		return totalMarks;
 	}

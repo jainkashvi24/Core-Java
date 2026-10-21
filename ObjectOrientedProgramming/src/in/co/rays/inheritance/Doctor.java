@@ -7,7 +7,7 @@ public class Doctor extends Person {
 	public void setRegistrationNo(String registrationNo) {
 		this.registrationNo = registrationNo;
 	}
-	
+
 	public String getRegistrationNo() {
 		return registrationNo;
 	}
