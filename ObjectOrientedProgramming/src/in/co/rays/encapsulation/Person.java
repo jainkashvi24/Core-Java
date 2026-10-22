@@ -36,6 +36,7 @@ public class Person {
 
 	public int getAge() {
 		Date d = new Date();
+		@SuppressWarnings("deprecation")
 		int age = d.getYear() - dob.getYear();
 
 		return age;
