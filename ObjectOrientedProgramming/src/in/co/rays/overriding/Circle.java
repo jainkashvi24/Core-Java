@@ -9,7 +9,7 @@ public class Circle extends Shape {
 	}
 
 	public Circle(int radius) {
-		super();
+		//super();
 		this.radius = radius;
 		System.out.println("Circle class constructor with radius: " + radius);
 	}

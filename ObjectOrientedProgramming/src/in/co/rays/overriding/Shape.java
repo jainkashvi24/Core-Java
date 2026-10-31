@@ -10,7 +10,7 @@ public class Shape {
 	}
 
 	public Shape(int borderWidth) {
-		this();
+		//this();
 		this.borderWidth = borderWidth;
 		System.out.println("This is parameterized constructor with borderWidth: " + borderWidth);
 	}
