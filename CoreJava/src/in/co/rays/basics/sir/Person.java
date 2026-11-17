@@ -9,6 +9,7 @@ public class Person {
 
 	public void test() {
 		int a = 10;
+		System.out.println(a);
 	}
 
 }

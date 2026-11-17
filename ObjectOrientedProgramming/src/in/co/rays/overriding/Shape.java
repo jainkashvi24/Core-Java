@@ -20,6 +20,11 @@ public class Shape {
 		this.color = color;
 		System.out.println("This is parameterized constructor with borderWidth: " + borderWidth + " and color: " + color);
 	}
+	
+	public void size() {
+		System.out.println(borderWidth);
+		System.out.println(color);
+	}
 
 	public int getArea() {
 		return 0;
