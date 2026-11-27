@@ -7,7 +7,7 @@ import java.util.List;
 public class TestIterator {
 
 	public static void main(String[] args) {
-		List list = new ArrayList();
+		List<String> list = new ArrayList<>();
 		list.add("apple");
 		list.add("banana");
 		list.add("mango");
@@ -17,7 +17,7 @@ public class TestIterator {
 		list.add("langoon");
 		list.add("litchi");
 
-		Iterator it = list.iterator();
+		Iterator<String> it = list.iterator();
 		// fail-fast condition- after creating of Iterator object we cannot add
 		// elements
 		while (it.hasNext()) {

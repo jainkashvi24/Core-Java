@@ -5,7 +5,7 @@ import java.util.ArrayList;
 public class TestList {
 	
 	public static void main(String[] args) {
-		List list=new ArrayList();
+		List<Object> list=new ArrayList<>();
 		list.add("kashvi");
 		list.add(24);
 		list.add(24.5);
